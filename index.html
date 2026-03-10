@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sandoval | Boarding Pass</title>
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="alternate icon" href="./favicon.ico" />
+    <link rel="apple-touch-icon" href="./logo.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <div class="pointer-events-none fixed inset-0">
+      <div class="absolute inset-0 bg-[radial-gradient(900px_circle_at_20%_10%,rgba(56,189,248,0.18),transparent_55%),radial-gradient(900px_circle_at_80%_40%,rgba(168,85,247,0.14),transparent_55%),radial-gradient(900px_circle_at_50%_90%,rgba(34,197,94,0.10),transparent_60%)]"></div>
+      <div class="absolute inset-0 opacity-[0.06] [background-image:linear-gradient(to_right,rgba(255,255,255,0.28)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.28)_1px,transparent_1px)] [background-size:72px_72px]"></div>
+    </div>
+
+    <main class="relative mx-auto flex min-h-screen max-w-5xl items-center justify-center px-4 py-12">
+      <section class="w-full">
+        <div class="mb-6 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <div class="relative h-10 w-10 overflow-hidden rounded-xl bg-slate-950/40 ring-1 ring-white/10">
+              <img
+                src="./logo.png"
+                alt="SB SYSTEMS logo"
+                class="h-full w-full object-contain p-1.5"
+                loading="eager"
+                decoding="async"
+                onerror="this.style.display='none'; this.parentElement.classList.add('bg-gradient-to-br','from-sky-400','to-fuchsia-500')"
+              />
+            </div>
+            <div>
+              <div class="text-sm font-medium tracking-wide text-slate-200">SB SYSTEMS</div>
+              <div class="text-xs text-slate-400">Personal boarding-pass card</div>
+            </div>
+          </div>
+
+          <div class="inline-flex items-center gap-1 rounded-2xl bg-white/5 p-1 ring-1 ring-white/10 backdrop-blur">
+            <button
+              type="button"
+              class="lang-btn rounded-xl px-3 py-1.5 text-xs font-semibold tracking-wide text-slate-200 hover:bg-white/10 data-[active=true]:bg-white/15"
+              data-lang="en"
+              data-active="true"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              class="lang-btn rounded-xl px-3 py-1.5 text-xs font-semibold tracking-wide text-slate-200 hover:bg-white/10 data-[active=true]:bg-white/15"
+              data-lang="pt"
+              data-active="false"
+            >
+              PT
+            </button>
+            <button
+              type="button"
+              class="lang-btn rounded-xl px-3 py-1.5 text-xs font-semibold tracking-wide text-slate-200 hover:bg-white/10 data-[active=true]:bg-white/15"
+              data-lang="es"
+              data-active="false"
+            >
+              ES
+            </button>
+          </div>
+        </div>
+
+        <div class="mb-6 overflow-hidden rounded-3xl bg-white/5 ring-1 ring-white/10 backdrop-blur">
+          <div class="relative isolate">
+            <img
+              src="./institucionalP.jpeg"
+              alt="Sandoval portrait"
+              class="absolute inset-0 h-full w-full object-cover object-[50%_30%]"
+              loading="eager"
+              decoding="async"
+            />
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/65 to-slate-950/20"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(900px_circle_at_10%_30%,rgba(56,189,248,0.22),transparent_50%)]"></div>
+
+            <div class="relative px-6 py-10 sm:px-8 sm:py-14">
+              <div class="inline-flex items-center gap-2 rounded-2xl bg-white/10 px-3 py-1 text-xs font-semibold tracking-wide text-slate-100 ring-1 ring-white/15 backdrop-blur">
+                <span class="h-1.5 w-1.5 rounded-full bg-sky-300"></span>
+                <span id="heroKicker">SB SYSTEMS</span>
+              </div>
+              <h2 class="mt-4 max-w-xl text-3xl font-semibold tracking-tight text-white sm:text-4xl" id="heroTitle">
+                Welcome aboard
+              </h2>
+              <p class="mt-2 max-w-xl text-sm leading-relaxed text-slate-200" id="heroSubtitle">
+                A minimal personal card inspired by boarding passes — clean, modern, and multilingual.
+              </p>
+
+              <div class="mt-6 flex flex-wrap items-center gap-3">
+                <a
+                  href="#pass"
+                  class="rounded-2xl bg-white px-4 py-2 text-sm font-semibold text-slate-900 shadow-sm hover:bg-slate-100"
+                  id="heroPrimaryCta"
+                >
+                  View boarding pass
+                </a>
+                <a
+                  href="#contact"
+                  class="rounded-2xl bg-white/10 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/20 backdrop-blur hover:bg-white/15"
+                  id="heroSecondaryCta"
+                >
+                  Contact
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-6 overflow-hidden rounded-3xl bg-white/5 ring-1 ring-white/10 backdrop-blur">
+          <div class="px-6 py-8 sm:px-8 sm:py-10">
+            <div class="flex flex-col gap-4 border-b border-white/10 pb-5 sm:flex-row sm:items-end sm:justify-between">
+              <div class="flex items-center gap-4">
+                <div class="relative h-12 w-12 overflow-hidden rounded-2xl bg-slate-950/40 ring-1 ring-white/10">
+                  <img
+                    src="./logo.png"
+                    alt="SB SYSTEMS logo"
+                    class="h-full w-full object-contain p-2"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.style.display='none'; this.parentElement.classList.add('bg-gradient-to-br','from-sky-400','to-fuchsia-500')"
+                  />
+                </div>
+                <div>
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.35em] text-slate-400" id="manifestoLabel">
+                    A FICTIONAL TRIBUTE
+                  </div>
+                  <div class="mt-1 text-xl font-semibold tracking-tight text-white sm:text-2xl" id="manifestoTitle">
+                    The quiet engineer behind the curtain
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] font-semibold uppercase tracking-[0.35em] text-slate-400">
+                <span id="manifestoTag1">faith</span>
+                <span class="opacity-40">•</span>
+                <span id="manifestoTag2">family</span>
+                <span class="opacity-40">•</span>
+                <span id="manifestoTag3">craft</span>
+              </div>
+            </div>
+
+            <div class="mt-6 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+              <div>
+                <p
+                  class="text-sm leading-relaxed text-slate-200 first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:text-4xl first-letter:font-semibold first-letter:leading-none"
+                  id="manifestoIntro"
+                >
+                  From his public profiles: a Christian, a father, a friend, and a programming lover.
+                </p>
+                <p class="mt-4 text-sm leading-relaxed text-slate-200" id="manifestoBody">
+                  In the noise of timelines and feeds, he prefers the quiet of craft: small, deliberate decisions that make systems feel effortless.
+                </p>
+              </div>
+
+              <div class="grid gap-3">
+                <div class="rounded-2xl bg-slate-950/40 p-4 ring-1 ring-white/10">
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.35em] text-slate-400">Lorca</div>
+                  <p class="mt-3 font-serif text-base leading-relaxed text-slate-100" id="manifestoQuote1">
+                    Gabriel García Lorca might whisper: “He codes like moonlight—soft, relentless, and precise.”
+                  </p>
+                </div>
+                <div class="rounded-2xl bg-slate-950/40 p-4 ring-1 ring-white/10">
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.35em] text-slate-400">C. S. Lewis</div>
+                  <p class="mt-3 font-serif text-base leading-relaxed text-slate-100" id="manifestoQuote2">
+                    C. S. Lewis might write: “He builds bridges of logic so people can cross in peace.”
+                  </p>
+                </div>
+                <div class="rounded-2xl bg-slate-950/40 p-4 ring-1 ring-white/10">
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.35em] text-slate-400" id="manifestoRealityLabel">
+                    reality
+                  </div>
+                  <p class="mt-3 font-serif text-base leading-relaxed text-slate-100" id="manifestoQuote3">
+                    But the truth is simpler: Sandoval turns complexity into calm, and ideas into working systems.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
+              <div class="text-xs text-slate-400" id="manifestoNote">Not a real quote — an homage.</div>
+              <div class="text-xs text-slate-500" id="manifestoSource">Source: GitHub bio + public links</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="pass" class="overflow-hidden rounded-3xl bg-white/5 ring-1 ring-white/10 backdrop-blur">
+          <div class="grid gap-0 lg:grid-cols-[1.35fr_0.65fr]">
+            <div class="p-6 sm:p-8">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <div class="inline-flex items-center gap-2 rounded-2xl bg-white/5 px-3 py-1 text-xs font-semibold tracking-wide text-slate-200 ring-1 ring-white/10">
+                    <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                    <span id="ticketLabel">BOARDING PASS</span>
+                  </div>
+                  <h1 class="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">Sandoval Bezerra</h1>
+                  <p class="mt-1 text-sm text-slate-300" id="headline">Software developer</p>
+                </div>
+
+                <div class="hidden sm:block text-right">
+                  <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="flightLabel">flight</div>
+                  <div class="mt-1 font-mono text-xl text-slate-100">SB-0103</div>
+                  <div class="mt-1 text-xs text-slate-400" id="issuedLabel">issued</div>
+                  <div class="font-mono text-xs text-slate-300" id="issuedValue"></div>
+                </div>
+              </div>
+
+              <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-2xl bg-slate-950/40 p-4 ring-1 ring-white/10">
+                  <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="fromLabel">from</div>
+                  <div class="mt-1 flex items-end justify-between gap-3">
+                    <div>
+                      <div class="text-2xl font-semibold tracking-tight">REC</div>
+                      <div class="text-xs text-slate-400" id="fromCity">Recife</div>
+                    </div>
+                    <div class="flex items-center gap-2 text-slate-400">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="opacity-80">
+                        <path
+                          d="M2.5 15.5l7.2-1.8 2.4 2.4 1.8-7.2 7.6-2a1 1 0 0 0 0-1.9l-18-4.8a1 1 0 0 0-1.2 1.2l4.8 18a1 1 0 0 0 1.9 0l2-7.6z"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                      <span class="text-xs font-semibold tracking-wide" id="routeLabel">route</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rounded-2xl bg-slate-950/40 p-4 ring-1 ring-white/10">
+                  <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="toLabel">to</div>
+                  <div class="mt-1 flex items-end justify-between gap-3">
+                    <div>
+                      <div class="text-2xl font-semibold tracking-tight">WWW</div>
+                      <div class="text-xs text-slate-400" id="toCity">Worldwide</div>
+                    </div>
+                    <div class="text-right">
+                      <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="statusLabel">status</div>
+                      <div class="mt-1 text-sm font-semibold text-emerald-300" id="statusValue">Available</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 rounded-2xl bg-slate-950/40 p-4 ring-1 ring-white/10">
+                <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="aboutLabel">about</div>
+                <p class="mt-2 text-sm leading-relaxed text-slate-200" id="aboutText"></p>
+                <div class="mt-4 flex flex-wrap items-center gap-2" id="tagRow">
+                  <span class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-white/10">PHP</span>
+                  <span class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-white/10">MySQL</span>
+                  <span class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-white/10">Python</span>
+                  <span class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-white/10">AI Agents</span>
+                  <span class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-white/10">WinDev</span>
+                  <span class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-white/10">Kotlin</span>
+                  <span class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-slate-200 ring-1 ring-white/10">Godot</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="border-t border-white/10 lg:border-l lg:border-t-0">
+              <div class="relative px-6 py-8 sm:px-8">
+                <div class="absolute left-0 top-0 hidden h-full w-px bg-white/10 lg:block"></div>
+
+                <div class="flex items-center justify-between">
+                  <div>
+                    <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="gateLabel">gate</div>
+                    <div class="mt-1 font-mono text-lg text-slate-100">G-07</div>
+                  </div>
+                  <div class="text-right">
+                    <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="seatLabel">seat</div>
+                    <div class="mt-1 font-mono text-lg text-slate-100">7A</div>
+                  </div>
+                </div>
+
+                <div class="mt-5 grid grid-cols-2 gap-3">
+                  <div class="rounded-2xl bg-slate-950/40 p-3 ring-1 ring-white/10">
+                    <div class="text-[11px] uppercase tracking-[0.25em] text-slate-400" id="boardingLabel">boarding</div>
+                    <div class="mt-1 font-mono text-sm text-slate-200" id="boardingValue">Now</div>
+                  </div>
+                  <div class="rounded-2xl bg-slate-950/40 p-3 ring-1 ring-white/10">
+                    <div class="text-[11px] uppercase tracking-[0.25em] text-slate-400" id="classLabel">class</div>
+                    <div class="mt-1 font-mono text-sm text-slate-200">PRO</div>
+                  </div>
+                </div>
+
+                <div class="mt-6" id="contact">
+                  <div class="flex items-center justify-between">
+                    <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="contactLabel">contact</div>
+                    <a
+                      class="rounded-xl bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-200 ring-1 ring-white/10 hover:bg-white/10"
+                      id="copyLink"
+                      href="#"
+                    >
+                      Copy link
+                    </a>
+                  </div>
+                  <div class="mt-3 grid gap-2">
+                    <a
+                      class="group flex items-center justify-between rounded-2xl bg-slate-950/40 px-4 py-3 ring-1 ring-white/10 hover:bg-slate-950/60"
+                      href="#"
+                      target="_blank"
+                      rel="noreferrer"
+                      id="linkLinkedIn"
+                    >
+                      <span class="text-sm font-semibold text-slate-100">LinkedIn</span>
+                      <span class="text-xs text-slate-400 group-hover:text-slate-300" id="linkHintLinkedIn">Profile</span>
+                    </a>
+                    <a
+                      class="group flex items-center justify-between rounded-2xl bg-slate-950/40 px-4 py-3 ring-1 ring-white/10 hover:bg-slate-950/60"
+                      href="#"
+                      target="_blank"
+                      rel="noreferrer"
+                      id="linkGitHub"
+                    >
+                      <span class="text-sm font-semibold text-slate-100">GitHub</span>
+                      <span class="text-xs text-slate-400 group-hover:text-slate-300" id="linkHintGitHub">Repos</span>
+                    </a>
+                    <a
+                      class="group flex items-center justify-between rounded-2xl bg-slate-950/40 px-4 py-3 ring-1 ring-white/10 hover:bg-slate-950/60"
+                      href="#"
+                      target="_blank"
+                      rel="noreferrer"
+                      id="linkInstagram"
+                    >
+                      <span class="text-sm font-semibold text-slate-100">Instagram</span>
+                      <span class="text-xs text-slate-400 group-hover:text-slate-300" id="linkHintInstagram">Photos</span>
+                    </a>
+                    <a
+                      class="group flex items-center justify-between rounded-2xl bg-slate-950/40 px-4 py-3 ring-1 ring-white/10 hover:bg-slate-950/60"
+                      href="#"
+                      target="_blank"
+                      rel="noreferrer"
+                      id="linkFacebook"
+                    >
+                      <span class="text-sm font-semibold text-slate-100">Facebook</span>
+                      <span class="text-xs text-slate-400 group-hover:text-slate-300" id="linkHintFacebook">Page</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="mt-7 overflow-hidden rounded-2xl bg-slate-950/40 ring-1 ring-white/10">
+                  <div class="flex items-center justify-between px-4 py-3">
+                    <div class="text-xs uppercase tracking-[0.3em] text-slate-400" id="scanLabel">scan</div>
+                    <div class="text-xs font-semibold text-slate-300" id="scanValue">SB SYSTEMS</div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <div class="grid grid-cols-12 gap-1">
+                      <div class="col-span-3 h-2 rounded bg-white/25"></div>
+                      <div class="col-span-2 h-2 rounded bg-white/10"></div>
+                      <div class="col-span-4 h-2 rounded bg-white/20"></div>
+                      <div class="col-span-1 h-2 rounded bg-white/10"></div>
+                      <div class="col-span-2 h-2 rounded bg-white/25"></div>
+
+                      <div class="col-span-2 h-2 rounded bg-white/10"></div>
+                      <div class="col-span-5 h-2 rounded bg-white/20"></div>
+                      <div class="col-span-1 h-2 rounded bg-white/10"></div>
+                      <div class="col-span-4 h-2 rounded bg-white/25"></div>
+
+                      <div class="col-span-4 h-2 rounded bg-white/20"></div>
+                      <div class="col-span-3 h-2 rounded bg-white/10"></div>
+                      <div class="col-span-5 h-2 rounded bg-white/25"></div>
+
+                      <div class="col-span-1 h-2 rounded bg-white/10"></div>
+                      <div class="col-span-6 h-2 rounded bg-white/25"></div>
+                      <div class="col-span-2 h-2 rounded bg-white/10"></div>
+                      <div class="col-span-3 h-2 rounded bg-white/20"></div>
+                    </div>
+                    <div class="mt-3 font-mono text-xs tracking-[0.25em] text-slate-400">SB0103 • REC → WWW • 7A</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div class="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 border-t border-dashed border-white/15"></div>
+            <div class="absolute left-0 top-1/2 h-9 w-9 -translate-x-1/2 -translate-y-1/2 rounded-full bg-slate-950"></div>
+            <div class="absolute right-0 top-1/2 h-9 w-9 translate-x-1/2 -translate-y-1/2 rounded-full bg-slate-950"></div>
+          </div>
+
+          <div class="px-6 py-5 sm:px-8 sm:py-6">
+            <div class="flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-center">
+              <div class="text-xs text-slate-400" id="footerLine">SB SYSTEMS • Sandoval Bezerra</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const i18n = {
+        en: {
+          heroKicker: "SB SYSTEMS",
+          heroTitle: "Welcome aboard",
+          heroSubtitle:
+            "A minimal personal card inspired by boarding passes — clean, modern, and multilingual.",
+          heroPrimaryCta: "View boarding pass",
+          heroSecondaryCta: "Contact",
+          manifestoLabel: "A FICTIONAL TRIBUTE",
+          manifestoTitle: "The quiet engineer behind the curtain",
+          manifestoTag1: "faith",
+          manifestoTag2: "family",
+          manifestoTag3: "craft",
+          manifestoIntro: "From his public profiles: a Christian, a father, a friend, and a programming lover.",
+          manifestoBody:
+            "In the noise of timelines and feeds, he prefers the quiet of craft: small, deliberate decisions that make systems feel effortless.",
+          manifestoQuote1:
+            "Gabriel García Lorca might whisper: “He codes like moonlight—soft, relentless, and precise.”",
+          manifestoQuote2: "C. S. Lewis might write: “He builds bridges of logic so people can cross in peace.”",
+          manifestoRealityLabel: "reality",
+          manifestoQuote3: "But the truth is simpler: Sandoval turns complexity into calm, and ideas into working systems.",
+          manifestoNote: "Not a real quote — an homage.",
+          manifestoSource: "Source: GitHub bio + public links",
+          ticketLabel: "BOARDING PASS",
+          headline: "Software developer",
+          flightLabel: "flight",
+          issuedLabel: "issued",
+          fromLabel: "from",
+          toLabel: "to",
+          fromCity: "Recife",
+          toCity: "Worldwide",
+          statusLabel: "status",
+          statusValue: "Available",
+          routeLabel: "route",
+          aboutLabel: "about",
+          aboutText:
+            "Christian, father, friend, and a programming lover. I build practical web solutions and APIs, keeping things simple, secure, and reliable.",
+          gateLabel: "gate",
+          seatLabel: "seat",
+          boardingLabel: "boarding",
+          boardingValue: "Now",
+          classLabel: "class",
+          contactLabel: "contact",
+          copyLink: "Copy link",
+          copiedLabel: "Copied",
+          linkHintLinkedIn: "Profile",
+          linkHintGitHub: "Repos",
+          linkHintInstagram: "Photos",
+          linkHintFacebook: "Page",
+          scanLabel: "scan",
+          footerLine: "SB SYSTEMS • Sandoval Bezerra",
+        },
+        pt: {
+          heroKicker: "SB SYSTEMS",
+          heroTitle: "Bem-vindo a bordo",
+          heroSubtitle:
+            "Um cartão pessoal minimalista inspirado em cartões de embarque — limpo, moderno e multilíngue.",
+          heroPrimaryCta: "Ver cartão",
+          heroSecondaryCta: "Contato",
+          manifestoLabel: "TRIBUTO FICCIONAL",
+          manifestoTitle: "O engenheiro silencioso por trás da cortina",
+          manifestoTag1: "fé",
+          manifestoTag2: "família",
+          manifestoTag3: "ofício",
+          manifestoIntro: "Pelos perfis públicos: cristão, pai, amigo e amante da programação.",
+          manifestoBody:
+            "No barulho de timelines e feeds, ele prefere o silêncio do ofício: decisões pequenas e cuidadosas que fazem sistemas parecerem simples.",
+          manifestoQuote1:
+            "Gabriel García Lorca diria (num verso imaginado): “Ele programa como luar — suave, insistente e preciso.”",
+          manifestoQuote2:
+            "C. S. Lewis diria (num ensaio imaginado): “Ele constrói pontes de lógica para que outros atravessem em paz.”",
+          manifestoRealityLabel: "realidade",
+          manifestoQuote3:
+            "Mas, na realidade, eu o descrevo assim: Sandoval transforma complexidade em calma, e ideias em sistemas que funcionam.",
+          manifestoNote: "Não é citação real — é homenagem.",
+          manifestoSource: "Fonte: bio do GitHub + links públicos",
+          ticketLabel: "CARTÃO DE EMBARQUE",
+          headline: "Desenvolvedor de software",
+          flightLabel: "voo",
+          issuedLabel: "emitido",
+          fromLabel: "de",
+          toLabel: "para",
+          fromCity: "Recife",
+          toCity: "Mundo",
+          statusLabel: "status",
+          statusValue: "Disponível",
+          routeLabel: "rota",
+          aboutLabel: "sobre",
+          aboutText:
+            "Cristão, pai, amigo e amante da programação. Crio soluções web e APIs práticas, mantendo tudo simples, seguro e confiável.",
+          gateLabel: "portão",
+          seatLabel: "assento",
+          boardingLabel: "embarque",
+          boardingValue: "Agora",
+          classLabel: "classe",
+          contactLabel: "contato",
+          copyLink: "Copiar link",
+          copiedLabel: "Copiado",
+          linkHintLinkedIn: "Perfil",
+          linkHintGitHub: "Repositórios",
+          linkHintInstagram: "Fotos",
+          linkHintFacebook: "Página",
+          scanLabel: "scan",
+          footerLine: "SB SYSTEMS • Sandoval Bezerra",
+        },
+        es: {
+          heroKicker: "SB SYSTEMS",
+          heroTitle: "Bienvenido a bordo",
+          heroSubtitle:
+            "Una tarjeta personal minimalista inspirada en pases de abordaje — limpia, moderna y multilingüe.",
+          heroPrimaryCta: "Ver pase",
+          heroSecondaryCta: "Contacto",
+          manifestoLabel: "TRIBUTO FICTICIO",
+          manifestoTitle: "El ingeniero silencioso tras el telón",
+          manifestoTag1: "fe",
+          manifestoTag2: "familia",
+          manifestoTag3: "oficio",
+          manifestoIntro: "Según sus perfiles públicos: cristiano, padre, amigo y amante de la programación.",
+          manifestoBody:
+            "En el ruido de las líneas de tiempo y los feeds, prefiere el silencio del oficio: decisiones pequeñas y cuidadosas que hacen que los sistemas parezcan simples.",
+          manifestoQuote1:
+            "Gabriel García Lorca diría (en un verso imaginado): “Programa como luz de luna: suave, constante y preciso.”",
+          manifestoQuote2:
+            "C. S. Lewis diría (en un ensayo imaginado): “Construye puentes de lógica para que otros crucen en paz.”",
+          manifestoRealityLabel: "realidad",
+          manifestoQuote3:
+            "Pero, en realidad, yo lo describo así: Sandoval convierte complejidad en calma e ideas en sistemas que funcionan.",
+          manifestoNote: "No es una cita real — es un homenaje.",
+          manifestoSource: "Fuente: bio de GitHub + enlaces públicos",
+          ticketLabel: "PASE DE ABORDAJE",
+          headline: "Desarrollador de software",
+          flightLabel: "vuelo",
+          issuedLabel: "emitido",
+          fromLabel: "de",
+          toLabel: "a",
+          fromCity: "Recife",
+          toCity: "Mundo",
+          statusLabel: "estado",
+          statusValue: "Disponible",
+          routeLabel: "ruta",
+          aboutLabel: "sobre mí",
+          aboutText:
+            "Cristiano, padre, amigo y amante de la programación. Creo soluciones web y APIs prácticas, manteniendo todo simple, seguro y confiable.",
+          gateLabel: "puerta",
+          seatLabel: "asiento",
+          boardingLabel: "embarque",
+          boardingValue: "Ahora",
+          classLabel: "clase",
+          contactLabel: "contacto",
+          copyLink: "Copiar link",
+          copiedLabel: "Copiado",
+          linkHintLinkedIn: "Perfil",
+          linkHintGitHub: "Repos",
+          linkHintInstagram: "Fotos",
+          linkHintFacebook: "Página",
+          scanLabel: "scan",
+          footerLine: "SB SYSTEMS • Sandoval Bezerra",
+        },
+      };
+
+      function setText(id, value) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.textContent = value;
+      }
+
+      function applyLang(lang) {
+        const dict = i18n[lang] || i18n.en;
+        setText("heroKicker", dict.heroKicker);
+        setText("heroTitle", dict.heroTitle);
+        setText("heroSubtitle", dict.heroSubtitle);
+        setText("heroPrimaryCta", dict.heroPrimaryCta);
+        setText("heroSecondaryCta", dict.heroSecondaryCta);
+        setText("manifestoLabel", dict.manifestoLabel);
+        setText("manifestoTitle", dict.manifestoTitle);
+        setText("manifestoTag1", dict.manifestoTag1);
+        setText("manifestoTag2", dict.manifestoTag2);
+        setText("manifestoTag3", dict.manifestoTag3);
+        setText("manifestoIntro", dict.manifestoIntro);
+        setText("manifestoBody", dict.manifestoBody);
+        setText("manifestoQuote1", dict.manifestoQuote1);
+        setText("manifestoQuote2", dict.manifestoQuote2);
+        setText("manifestoRealityLabel", dict.manifestoRealityLabel);
+        setText("manifestoQuote3", dict.manifestoQuote3);
+        setText("manifestoNote", dict.manifestoNote);
+        setText("manifestoSource", dict.manifestoSource);
+        setText("ticketLabel", dict.ticketLabel);
+        setText("headline", dict.headline);
+        setText("flightLabel", dict.flightLabel);
+        setText("issuedLabel", dict.issuedLabel);
+        setText("fromLabel", dict.fromLabel);
+        setText("toLabel", dict.toLabel);
+        setText("fromCity", dict.fromCity);
+        setText("toCity", dict.toCity);
+        setText("statusLabel", dict.statusLabel);
+        setText("statusValue", dict.statusValue);
+        setText("routeLabel", dict.routeLabel);
+        setText("aboutLabel", dict.aboutLabel);
+        setText("aboutText", dict.aboutText);
+        setText("gateLabel", dict.gateLabel);
+        setText("seatLabel", dict.seatLabel);
+        setText("boardingLabel", dict.boardingLabel);
+        setText("boardingValue", dict.boardingValue);
+        setText("classLabel", dict.classLabel);
+        setText("contactLabel", dict.contactLabel);
+        setText("copyLink", dict.copyLink);
+        setText("linkHintLinkedIn", dict.linkHintLinkedIn);
+        setText("linkHintGitHub", dict.linkHintGitHub);
+        setText("linkHintInstagram", dict.linkHintInstagram);
+        setText("linkHintFacebook", dict.linkHintFacebook);
+        setText("scanLabel", dict.scanLabel);
+        setText("footerLine", dict.footerLine);
+
+        document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
+      }
+
+      function setActiveLangButton(lang) {
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.dataset.active = btn.dataset.lang === lang ? "true" : "false";
+        });
+      }
+
+      function parseLinks(text) {
+        const urls = (text.match(/https?:\/\/[^\s]+/g) || []).map((u) => u.trim());
+        const byHost = new Map();
+        for (const url of urls) {
+          try {
+            const host = new URL(url).hostname.replace(/^www\./, "");
+            if (!byHost.has(host)) byHost.set(host, url);
+          } catch {}
+        }
+        return {
+          linkedin: byHost.get("linkedin.com"),
+          github: byHost.get("github.com"),
+          instagram: byHost.get("instagram.com"),
+          facebook: byHost.get("facebook.com"),
+        };
+      }
+
+      function setHref(id, url) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (!url) {
+          el.classList.add("opacity-50", "pointer-events-none");
+          el.setAttribute("aria-disabled", "true");
+          el.href = "#";
+          return;
+        }
+        el.href = url;
+      }
+
+      async function hydrateLinksFromTxt() {
+        try {
+          const res = await fetch("./sbsystems.txt", { cache: "no-store" });
+          if (!res.ok) return;
+          const text = await res.text();
+          const links = parseLinks(text);
+          setHref("linkLinkedIn", links.linkedin);
+          setHref("linkGitHub", links.github);
+          setHref("linkInstagram", links.instagram);
+          setHref("linkFacebook", links.facebook);
+        } catch {}
+      }
+
+      function setupCopyLink() {
+        const btn = document.getElementById("copyLink");
+        if (!btn) return;
+        btn.addEventListener("click", async (e) => {
+          e.preventDefault();
+          const url =
+            document.getElementById("linkLinkedIn")?.href ||
+            document.getElementById("linkGitHub")?.href ||
+            window.location.href;
+          try {
+            await navigator.clipboard.writeText(url);
+            const active = document.querySelector('.lang-btn[data-active="true"]')?.dataset.lang || "en";
+            btn.textContent = (i18n[active] || i18n.en).copiedLabel;
+            setTimeout(() => {
+              btn.textContent = (i18n[active] || i18n.en).copyLink;
+            }, 900);
+          } catch {
+            window.prompt("Copy this link:", url);
+          }
+        });
+      }
+
+      function setIssuedDate() {
+        const el = document.getElementById("issuedValue");
+        if (!el) return;
+        const now = new Date();
+        const pad = (n) => String(n).padStart(2, "0");
+        el.textContent = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(
+          now.getHours()
+        )}:${pad(now.getMinutes())}`;
+      }
+
+      function wireLanguageButtons() {
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const lang = btn.dataset.lang || "en";
+            setActiveLangButton(lang);
+            applyLang(lang);
+          });
+        });
+      }
+
+      setIssuedDate();
+      wireLanguageButtons();
+      setupCopyLink();
+      hydrateLinksFromTxt();
+      applyLang("en");
+    </script>
+  </body>
+</html>
